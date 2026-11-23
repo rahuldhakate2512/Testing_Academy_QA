@@ -1,0 +1,4 @@
+.env
+src/backend/config/settings.local.json
+node_modules
+node_modules/**
