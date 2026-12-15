@@ -1,6 +1,7 @@
 {
   "name": "jira-test-case-generator",
   "private": true,
+  "type": "module",
   "workspaces": ["src/frontend", "src/backend"],
   "scripts": {
     "dev": "concurrently -k \"npm run dev --workspace src/frontend\" \"npm run dev --workspace src/backend\"",
